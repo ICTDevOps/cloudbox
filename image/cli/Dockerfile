@@ -219,7 +219,7 @@ RUN --mount=type=bind,source=build,target=/build \
 
 # --- k9s ---
 # renovate: datasource=github-releases depName=derailed/k9s extractVersion=^v(?<version>.+)$
-ARG K9S_VERSION=0.51.0
+ARG K9S_VERSION=0.60.0
 RUN --mount=type=bind,source=build,target=/build \
     . /build/fetch.sh && cd /tmp \
  && f="k9s_Linux_${TARGETARCH}.tar.gz" \
