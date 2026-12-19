@@ -124,7 +124,7 @@ RUN --mount=type=bind,source=build,target=/build \
     pwsh -NoLogo -NoProfile -File /build/install-psmodule.ps1 -Name MicrosoftTeams -Version "${TEAMS_PS_VERSION}"
 
 # renovate: datasource=nuget depName=PnP.PowerShell registryUrl=https://www.powershellgallery.com/api/v2/
-ARG PNP_PS_VERSION=3.4.1
+ARG PNP_PS_VERSION=3.5.0
 RUN --mount=type=bind,source=build,target=/build \
     pwsh -NoLogo -NoProfile -File /build/install-psmodule.ps1 -Name PnP.PowerShell -Version "${PNP_PS_VERSION}"
 
