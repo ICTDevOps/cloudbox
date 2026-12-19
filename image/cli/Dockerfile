@@ -114,7 +114,7 @@ RUN --mount=type=bind,source=build,target=/build \
     pwsh -NoLogo -NoProfile -File /build/install-psmodule.ps1 -Name Microsoft.Graph -Version "${MSGRAPH_PS_VERSION}"
 
 # renovate: datasource=nuget depName=ExchangeOnlineManagement registryUrl=https://www.powershellgallery.com/api/v2/
-ARG EXO_PS_VERSION=3.10.1
+ARG EXO_PS_VERSION=3.11.1
 RUN --mount=type=bind,source=build,target=/build \
     pwsh -NoLogo -NoProfile -File /build/install-psmodule.ps1 -Name ExchangeOnlineManagement -Version "${EXO_PS_VERSION}"
 
