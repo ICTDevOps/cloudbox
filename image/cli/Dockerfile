@@ -119,7 +119,7 @@ RUN --mount=type=bind,source=build,target=/build \
     pwsh -NoLogo -NoProfile -File /build/install-psmodule.ps1 -Name ExchangeOnlineManagement -Version "${EXO_PS_VERSION}"
 
 # renovate: datasource=nuget depName=MicrosoftTeams registryUrl=https://www.powershellgallery.com/api/v2/
-ARG TEAMS_PS_VERSION=8.0.0
+ARG TEAMS_PS_VERSION=8.1.0
 RUN --mount=type=bind,source=build,target=/build \
     pwsh -NoLogo -NoProfile -File /build/install-psmodule.ps1 -Name MicrosoftTeams -Version "${TEAMS_PS_VERSION}"
 
