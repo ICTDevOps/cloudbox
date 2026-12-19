@@ -109,7 +109,7 @@ RUN --mount=type=bind,source=build,target=/build \
     pwsh -NoLogo -NoProfile -File /build/install-psmodule.ps1 -Name Az -Version "${AZ_PS_VERSION}"
 
 # renovate: datasource=nuget depName=Microsoft.Graph registryUrl=https://www.powershellgallery.com/api/v2/
-ARG MSGRAPH_PS_VERSION=2.41.1
+ARG MSGRAPH_PS_VERSION=2.42.0
 RUN --mount=type=bind,source=build,target=/build \
     pwsh -NoLogo -NoProfile -File /build/install-psmodule.ps1 -Name Microsoft.Graph -Version "${MSGRAPH_PS_VERSION}"
 
