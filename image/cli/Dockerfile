@@ -104,7 +104,7 @@ RUN --mount=type=bind,source=build,target=/build \
 # --- Modules PowerShell (scope AllUsers : /usr/local/share/powershell/Modules) ---
 # Les modules installés par l'utilisateur (scope CurrentUser) vont dans /home/dev, le volume persistant.
 # renovate: datasource=nuget depName=Az registryUrl=https://www.powershellgallery.com/api/v2/
-ARG AZ_PS_VERSION=16.5.0
+ARG AZ_PS_VERSION=17.1.0
 RUN --mount=type=bind,source=build,target=/build \
     pwsh -NoLogo -NoProfile -File /build/install-psmodule.ps1 -Name Az -Version "${AZ_PS_VERSION}"
 
